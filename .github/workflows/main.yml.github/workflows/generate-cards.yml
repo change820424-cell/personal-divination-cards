@@ -1,0 +1,86 @@
+name: Generate Divination Cards
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - scripts/generate_cards.py
+      - .github/workflows/generate-cards.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-divination-cards
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-noto-core
+
+      - name: Install Pillow
+        run: python -m pip install Pillow==11.3.0
+
+      - name: Generate card images
+        run: python scripts/generate_cards.py
+
+      - name: Validate generated assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image
+          import json
+
+          index = json.loads(
+              Path("cards.json").read_text(encoding="utf-8")
+          )
+
+          assert len(index["tarot"]) == 78
+          assert len(index["lenormand"]) == 36
+
+          images = (
+              list(Path("tarot").glob("*.png")) +
+              list(Path("lenormand").glob("*.png"))
+          )
+
+          assert len(images) == 194
+
+          for path in images:
+              with Image.open(path) as image:
+                  assert image.size == (600, 900), path
+                  assert image.format == "PNG", path
+                  image.verify()
+
+          print("All 194 images passed validation.")
+          PY
+
+      - name: Save generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add tarot lenormand cards.json
+
+          if git diff --cached --quiet; then
+            echo "No changes required."
+          else
+            git commit -m "Generate 194 divination card assets"
+            git push origin HEAD:main
+          fi
