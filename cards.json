@@ -1,0 +1,358 @@
+{
+  "tarot": {
+    "愚者": {
+      "upright": "tarot/00.png",
+      "reversed": "tarot/00-reversed.png"
+    },
+    "魔術師": {
+      "upright": "tarot/01.png",
+      "reversed": "tarot/01-reversed.png"
+    },
+    "女祭司": {
+      "upright": "tarot/02.png",
+      "reversed": "tarot/02-reversed.png"
+    },
+    "皇后": {
+      "upright": "tarot/03.png",
+      "reversed": "tarot/03-reversed.png"
+    },
+    "皇帝": {
+      "upright": "tarot/04.png",
+      "reversed": "tarot/04-reversed.png"
+    },
+    "教皇": {
+      "upright": "tarot/05.png",
+      "reversed": "tarot/05-reversed.png"
+    },
+    "戀人": {
+      "upright": "tarot/06.png",
+      "reversed": "tarot/06-reversed.png"
+    },
+    "戰車": {
+      "upright": "tarot/07.png",
+      "reversed": "tarot/07-reversed.png"
+    },
+    "力量": {
+      "upright": "tarot/08.png",
+      "reversed": "tarot/08-reversed.png"
+    },
+    "隱者": {
+      "upright": "tarot/09.png",
+      "reversed": "tarot/09-reversed.png"
+    },
+    "命運之輪": {
+      "upright": "tarot/10.png",
+      "reversed": "tarot/10-reversed.png"
+    },
+    "正義": {
+      "upright": "tarot/11.png",
+      "reversed": "tarot/11-reversed.png"
+    },
+    "倒吊人": {
+      "upright": "tarot/12.png",
+      "reversed": "tarot/12-reversed.png"
+    },
+    "死神": {
+      "upright": "tarot/13.png",
+      "reversed": "tarot/13-reversed.png"
+    },
+    "節制": {
+      "upright": "tarot/14.png",
+      "reversed": "tarot/14-reversed.png"
+    },
+    "惡魔": {
+      "upright": "tarot/15.png",
+      "reversed": "tarot/15-reversed.png"
+    },
+    "高塔": {
+      "upright": "tarot/16.png",
+      "reversed": "tarot/16-reversed.png"
+    },
+    "星星": {
+      "upright": "tarot/17.png",
+      "reversed": "tarot/17-reversed.png"
+    },
+    "月亮": {
+      "upright": "tarot/18.png",
+      "reversed": "tarot/18-reversed.png"
+    },
+    "太陽": {
+      "upright": "tarot/19.png",
+      "reversed": "tarot/19-reversed.png"
+    },
+    "審判": {
+      "upright": "tarot/20.png",
+      "reversed": "tarot/20-reversed.png"
+    },
+    "世界": {
+      "upright": "tarot/21.png",
+      "reversed": "tarot/21-reversed.png"
+    },
+    "權杖一": {
+      "upright": "tarot/22.png",
+      "reversed": "tarot/22-reversed.png"
+    },
+    "權杖二": {
+      "upright": "tarot/23.png",
+      "reversed": "tarot/23-reversed.png"
+    },
+    "權杖三": {
+      "upright": "tarot/24.png",
+      "reversed": "tarot/24-reversed.png"
+    },
+    "權杖四": {
+      "upright": "tarot/25.png",
+      "reversed": "tarot/25-reversed.png"
+    },
+    "權杖五": {
+      "upright": "tarot/26.png",
+      "reversed": "tarot/26-reversed.png"
+    },
+    "權杖六": {
+      "upright": "tarot/27.png",
+      "reversed": "tarot/27-reversed.png"
+    },
+    "權杖七": {
+      "upright": "tarot/28.png",
+      "reversed": "tarot/28-reversed.png"
+    },
+    "權杖八": {
+      "upright": "tarot/29.png",
+      "reversed": "tarot/29-reversed.png"
+    },
+    "權杖九": {
+      "upright": "tarot/30.png",
+      "reversed": "tarot/30-reversed.png"
+    },
+    "權杖十": {
+      "upright": "tarot/31.png",
+      "reversed": "tarot/31-reversed.png"
+    },
+    "權杖侍者": {
+      "upright": "tarot/32.png",
+      "reversed": "tarot/32-reversed.png"
+    },
+    "權杖騎士": {
+      "upright": "tarot/33.png",
+      "reversed": "tarot/33-reversed.png"
+    },
+    "權杖皇后": {
+      "upright": "tarot/34.png",
+      "reversed": "tarot/34-reversed.png"
+    },
+    "權杖國王": {
+      "upright": "tarot/35.png",
+      "reversed": "tarot/35-reversed.png"
+    },
+    "聖杯一": {
+      "upright": "tarot/36.png",
+      "reversed": "tarot/36-reversed.png"
+    },
+    "聖杯二": {
+      "upright": "tarot/37.png",
+      "reversed": "tarot/37-reversed.png"
+    },
+    "聖杯三": {
+      "upright": "tarot/38.png",
+      "reversed": "tarot/38-reversed.png"
+    },
+    "聖杯四": {
+      "upright": "tarot/39.png",
+      "reversed": "tarot/39-reversed.png"
+    },
+    "聖杯五": {
+      "upright": "tarot/40.png",
+      "reversed": "tarot/40-reversed.png"
+    },
+    "聖杯六": {
+      "upright": "tarot/41.png",
+      "reversed": "tarot/41-reversed.png"
+    },
+    "聖杯七": {
+      "upright": "tarot/42.png",
+      "reversed": "tarot/42-reversed.png"
+    },
+    "聖杯八": {
+      "upright": "tarot/43.png",
+      "reversed": "tarot/43-reversed.png"
+    },
+    "聖杯九": {
+      "upright": "tarot/44.png",
+      "reversed": "tarot/44-reversed.png"
+    },
+    "聖杯十": {
+      "upright": "tarot/45.png",
+      "reversed": "tarot/45-reversed.png"
+    },
+    "聖杯侍者": {
+      "upright": "tarot/46.png",
+      "reversed": "tarot/46-reversed.png"
+    },
+    "聖杯騎士": {
+      "upright": "tarot/47.png",
+      "reversed": "tarot/47-reversed.png"
+    },
+    "聖杯皇后": {
+      "upright": "tarot/48.png",
+      "reversed": "tarot/48-reversed.png"
+    },
+    "聖杯國王": {
+      "upright": "tarot/49.png",
+      "reversed": "tarot/49-reversed.png"
+    },
+    "寶劍一": {
+      "upright": "tarot/50.png",
+      "reversed": "tarot/50-reversed.png"
+    },
+    "寶劍二": {
+      "upright": "tarot/51.png",
+      "reversed": "tarot/51-reversed.png"
+    },
+    "寶劍三": {
+      "upright": "tarot/52.png",
+      "reversed": "tarot/52-reversed.png"
+    },
+    "寶劍四": {
+      "upright": "tarot/53.png",
+      "reversed": "tarot/53-reversed.png"
+    },
+    "寶劍五": {
+      "upright": "tarot/54.png",
+      "reversed": "tarot/54-reversed.png"
+    },
+    "寶劍六": {
+      "upright": "tarot/55.png",
+      "reversed": "tarot/55-reversed.png"
+    },
+    "寶劍七": {
+      "upright": "tarot/56.png",
+      "reversed": "tarot/56-reversed.png"
+    },
+    "寶劍八": {
+      "upright": "tarot/57.png",
+      "reversed": "tarot/57-reversed.png"
+    },
+    "寶劍九": {
+      "upright": "tarot/58.png",
+      "reversed": "tarot/58-reversed.png"
+    },
+    "寶劍十": {
+      "upright": "tarot/59.png",
+      "reversed": "tarot/59-reversed.png"
+    },
+    "寶劍侍者": {
+      "upright": "tarot/60.png",
+      "reversed": "tarot/60-reversed.png"
+    },
+    "寶劍騎士": {
+      "upright": "tarot/61.png",
+      "reversed": "tarot/61-reversed.png"
+    },
+    "寶劍皇后": {
+      "upright": "tarot/62.png",
+      "reversed": "tarot/62-reversed.png"
+    },
+    "寶劍國王": {
+      "upright": "tarot/63.png",
+      "reversed": "tarot/63-reversed.png"
+    },
+    "錢幣一": {
+      "upright": "tarot/64.png",
+      "reversed": "tarot/64-reversed.png"
+    },
+    "錢幣二": {
+      "upright": "tarot/65.png",
+      "reversed": "tarot/65-reversed.png"
+    },
+    "錢幣三": {
+      "upright": "tarot/66.png",
+      "reversed": "tarot/66-reversed.png"
+    },
+    "錢幣四": {
+      "upright": "tarot/67.png",
+      "reversed": "tarot/67-reversed.png"
+    },
+    "錢幣五": {
+      "upright": "tarot/68.png",
+      "reversed": "tarot/68-reversed.png"
+    },
+    "錢幣六": {
+      "upright": "tarot/69.png",
+      "reversed": "tarot/69-reversed.png"
+    },
+    "錢幣七": {
+      "upright": "tarot/70.png",
+      "reversed": "tarot/70-reversed.png"
+    },
+    "錢幣八": {
+      "upright": "tarot/71.png",
+      "reversed": "tarot/71-reversed.png"
+    },
+    "錢幣九": {
+      "upright": "tarot/72.png",
+      "reversed": "tarot/72-reversed.png"
+    },
+    "錢幣十": {
+      "upright": "tarot/73.png",
+      "reversed": "tarot/73-reversed.png"
+    },
+    "錢幣侍者": {
+      "upright": "tarot/74.png",
+      "reversed": "tarot/74-reversed.png"
+    },
+    "錢幣騎士": {
+      "upright": "tarot/75.png",
+      "reversed": "tarot/75-reversed.png"
+    },
+    "錢幣皇后": {
+      "upright": "tarot/76.png",
+      "reversed": "tarot/76-reversed.png"
+    },
+    "錢幣國王": {
+      "upright": "tarot/77.png",
+      "reversed": "tarot/77-reversed.png"
+    }
+  },
+  "lenormand": {
+    "騎士": "lenormand/01.png",
+    "幸運草": "lenormand/02.png",
+    "船": "lenormand/03.png",
+    "房屋": "lenormand/04.png",
+    "樹": "lenormand/05.png",
+    "雲": "lenormand/06.png",
+    "蛇": "lenormand/07.png",
+    "棺材": "lenormand/08.png",
+    "花束": "lenormand/09.png",
+    "鐮刀": "lenormand/10.png",
+    "鞭子": "lenormand/11.png",
+    "鳥": "lenormand/12.png",
+    "小孩": "lenormand/13.png",
+    "狐狸": "lenormand/14.png",
+    "熊": "lenormand/15.png",
+    "星星": "lenormand/16.png",
+    "鸛鳥": "lenormand/17.png",
+    "狗": "lenormand/18.png",
+    "高塔": "lenormand/19.png",
+    "花園": "lenormand/20.png",
+    "山": "lenormand/21.png",
+    "道路": "lenormand/22.png",
+    "老鼠": "lenormand/23.png",
+    "心": "lenormand/24.png",
+    "戒指": "lenormand/25.png",
+    "書": "lenormand/26.png",
+    "信": "lenormand/27.png",
+    "男人": "lenormand/28.png",
+    "女人": "lenormand/29.png",
+    "百合": "lenormand/30.png",
+    "太陽": "lenormand/31.png",
+    "月亮": "lenormand/32.png",
+    "鑰匙": "lenormand/33.png",
+    "魚": "lenormand/34.png",
+    "錨": "lenormand/35.png",
+    "十字架": "lenormand/36.png"
+  },
+  "backs": {
+    "tarot": "tarot/back.png",
+    "lenormand": "lenormand/back.png"
+  }
+}
